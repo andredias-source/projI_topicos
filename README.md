@@ -1,16 +1,21 @@
-# logica_educacional
+# 🧠 Mestre da Lógica - App Educacional em Flutter
 
-A new Flutter project.
+**Mestre da Lógica** é um aplicativo móvel desenvolvido em Flutter com o objetivo de ensinar Fundamentos de Lógica de Programação de forma interativa, gamificada e prática.
 
-## Getting Started
+## 🎯 Objetivo
+O projeto visa auxiliar iniciantes na área de tecnologia a compreenderem conceitos essenciais (como Algoritmos, Variáveis, Condicionais e Loops) através de um sistema de quiz progressivo, onde o aprendizado é reforçado por feedback imediato e explicações didáticas.
 
-This project is a starting point for a Flutter application.
+## 📱 Funcionalidades Principais
+* **3 Níveis de Dificuldade:** Fácil (Conceitos), Médio (Lógica/Condicionais) e Difícil (Loops/Vetores).
+* **Sistema de Aprovação:** O usuário só desbloqueia o próximo nível se atingir **60% de acerto**.
+* **Modo Revisão:** Após o teste, é possível visualizar o gabarito com cores (Verde/Vermelho) e explicações detalhadas para cada erro.
+* **Persistência de Dados:** O progresso e as respostas ficam salvos localmente no dispositivo (funcionamento offline total).
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠 Instalação e Execução
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Para rodar o projeto localmente, siga os passos:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. **Pré-requisitos:** Certifique-se de ter o [Flutter SDK](https://flutter.dev/docs/get-started/install) instalado.
+2. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/andredias-source/projI_topicos.git](https://github.com/andredias-source/projI_topicos.git)
