@@ -19,3 +19,29 @@ Para rodar o projeto localmente, siga os passos:
 2. **Clone o repositório:**
    ```bash
    git clone [https://github.com/andredias-source/projI_topicos.git](https://github.com/andredias-source/projI_topicos.git)
+
+## Instale as dependências:
+
+**1°** cd projI_topicos
+**2°** flutter clean
+**3°** flutter pub get
+
+
+## Execute o App:
+
+flutter run
+
+
+## 📂 Estrutura do Projeto
+O código segue o padrão de Organização Modular, separando responsabilidades:
+
+lib/data/: Contém o banco de questões estático.
+
+lib/models/: Classes que definem a estrutura dos dados.
+
+lib/screens/: Telas do aplicativo (Boas-vindas, Home, Quiz, Resultado).
+
+lib/main.dart: Configuração inicial e tema.
+
+## 👥 Créditos
+Desenvolvido por André Dias como parte da avaliação de Tópicos / Desenvolvimento Mobile.
